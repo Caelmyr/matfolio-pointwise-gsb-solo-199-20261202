@@ -1,0 +1,1709 @@
+{
+  "task_id": "gsb_solo_199_19",
+  "title": "MatFolio Shadow interpretation · three raised embossings on paper card · one more lamp photo order",
+  "workcard": {
+    "band": {
+      "x_from": 12,
+      "x_to": 30,
+      "y": 22,
+      "columns": 19,
+      "mm_per_column": 1,
+      "dark_gray_max": 40,
+      "bright_gray_min": 170
+    },
+    "marker_columns": [
+      16,
+      21,
+      26
+    ],
+    "embossings": [
+      {
+        "id": "A_x16",
+        "key": "A",
+        "x": 16,
+        "domain": [
+          2,
+          3
+        ],
+        "role": "borrowed floating embossing 1 (first work-card column)",
+        "order": 1
+      },
+      {
+        "id": "B_x26",
+        "key": "B",
+        "x": 26,
+        "domain": [
+          2,
+          3
+        ],
+        "role": "borrowed floating embossing 2 (second work-card column)",
+        "order": 2
+      },
+      {
+        "id": "C_x21",
+        "key": "C",
+        "x": 21,
+        "domain": [
+          0,
+          1
+        ],
+        "role": "middle embossing (card-side marker, 0/1 mm)",
+        "order": 3
+      }
+    ],
+    "promised_loaned_embossings": [
+      "A_x16",
+      "B_x26"
+    ],
+    "originals": [
+      {
+        "id": "ORIG_R2",
+        "label": "Original side-light photo 1 · shadows right",
+        "direction": "right",
+        "sign": 1,
+        "rate": 2
+      },
+      {
+        "id": "ORIG_L2",
+        "label": "Original side-light photo 2 · shadows left",
+        "direction": "left",
+        "sign": -1,
+        "rate": 2
+      }
+    ],
+    "available_slots": [
+      {
+        "id": "R3",
+        "direction": "right",
+        "sign": 1,
+        "rate": 3,
+        "label": "right-side 3-column lamp slot (lamp left, shadow toward +x)"
+      },
+      {
+        "id": "R4",
+        "direction": "right",
+        "sign": 1,
+        "rate": 4,
+        "label": "right-side 4-column lamp slot (lamp left, shadow toward +x)"
+      },
+      {
+        "id": "L3",
+        "direction": "left",
+        "sign": -1,
+        "rate": 3,
+        "label": "left-side 3-column lamp slot (lamp right, shadow toward -x)"
+      },
+      {
+        "id": "L4",
+        "direction": "left",
+        "sign": -1,
+        "rate": 4,
+        "label": "left-side 4-column lamp slot (lamp right, shadow toward -x)"
+      }
+    ],
+    "counting_rule": "r*h adjacent columns from the first cell next to the base, toward the lamp-back side; union cover => dark; markers excluded"
+  },
+  "original_codes": {
+    "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+    "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+  },
+  "pixel_reads": {
+    "ORIG_R2": {
+      "path": "/workspace/gsb_199_19/photos/original_R2_shadow_right_2col.png",
+      "y": 22,
+      "code": "BBBBMDDDDMDDBBMDDDD",
+      "ledger": {
+        "12": {
+          "x": 12,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "13": {
+          "x": 13,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "14": {
+          "x": 14,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "15": {
+          "x": 15,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "16": {
+          "x": 16,
+          "gray": 116.0,
+          "supported": true,
+          "raw_code": "U",
+          "marker": true,
+          "code": "M"
+        },
+        "17": {
+          "x": 17,
+          "gray": 33.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "18": {
+          "x": 18,
+          "gray": 31.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "19": {
+          "x": 19,
+          "gray": 37.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "20": {
+          "x": 20,
+          "gray": 27.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "21": {
+          "x": 21,
+          "gray": 116.0,
+          "supported": true,
+          "raw_code": "U",
+          "marker": true,
+          "code": "M"
+        },
+        "22": {
+          "x": 22,
+          "gray": 32.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "23": {
+          "x": 23,
+          "gray": 36.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "24": {
+          "x": 24,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "25": {
+          "x": 25,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "26": {
+          "x": 26,
+          "gray": 116.0,
+          "supported": true,
+          "raw_code": "U",
+          "marker": true,
+          "code": "M"
+        },
+        "27": {
+          "x": 27,
+          "gray": 37.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "28": {
+          "x": 28,
+          "gray": 27.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "29": {
+          "x": 29,
+          "gray": 38.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "30": {
+          "x": 30,
+          "gray": 28.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        }
+      }
+    },
+    "ORIG_L2": {
+      "path": "/workspace/gsb_199_19/photos/original_L2_shadow_left_2col.png",
+      "y": 22,
+      "code": "DDDDMBBDDMDDDDMBBBB",
+      "ledger": {
+        "12": {
+          "x": 12,
+          "gray": 28.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "13": {
+          "x": 13,
+          "gray": 28.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "14": {
+          "x": 14,
+          "gray": 27.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "15": {
+          "x": 15,
+          "gray": 35.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "16": {
+          "x": 16,
+          "gray": 116.0,
+          "supported": true,
+          "raw_code": "U",
+          "marker": true,
+          "code": "M"
+        },
+        "17": {
+          "x": 17,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "18": {
+          "x": 18,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "19": {
+          "x": 19,
+          "gray": 31.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "20": {
+          "x": 20,
+          "gray": 30.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "21": {
+          "x": 21,
+          "gray": 116.0,
+          "supported": true,
+          "raw_code": "U",
+          "marker": true,
+          "code": "M"
+        },
+        "22": {
+          "x": 22,
+          "gray": 30.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "23": {
+          "x": 23,
+          "gray": 31.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "24": {
+          "x": 24,
+          "gray": 29.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "25": {
+          "x": 25,
+          "gray": 29.0,
+          "supported": true,
+          "raw_code": "D",
+          "marker": false,
+          "code": "D"
+        },
+        "26": {
+          "x": 26,
+          "gray": 116.0,
+          "supported": true,
+          "raw_code": "U",
+          "marker": true,
+          "code": "M"
+        },
+        "27": {
+          "x": 27,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "28": {
+          "x": 28,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "29": {
+          "x": 29,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        },
+        "30": {
+          "x": 30,
+          "gray": 182.0,
+          "supported": true,
+          "raw_code": "B",
+          "marker": false,
+          "code": "B"
+        }
+      }
+    }
+  },
+  "photo_refs": {
+    "ORIG_R2": {
+      "capture_id": "f5085526ea2f4feea71147b91a4d8884",
+      "frame_hash": "225a70ec7b72fdd32894fbe3523ba5480ee3d00bbcbd535cd4f82f8d2634c4d4",
+      "name": "ORIG_R2 · side light, shadows RIGHT 2 col/mm (x=12..30,y=22)",
+      "png": "/workspace/gsb_199_19/photos/original_R2_shadow_right_2col.png",
+      "measurement_hash": "638c2938b303590544892f02ce45947fd9a10857900ceab0e1dde547f7e8a4a7"
+    },
+    "ORIG_L2": {
+      "capture_id": "6e5b5d24e6174b1aa7fdd9975f505633",
+      "frame_hash": "ffe855a6a5a304ae5ef60e31f64cc5f2e06ab73e17635d79dff4eab64324531d",
+      "name": "ORIG_L2 · side light, shadows LEFT 2 col/mm (x=12..30,y=22)",
+      "png": "/workspace/gsb_199_19/photos/original_L2_shadow_left_2col.png",
+      "measurement_hash": "dfe5b89ca8c382173c9e85118acaa7a4e53d1e78123d0feaa89ffb4915e046ba"
+    }
+  },
+  "elimination": {
+    "survivors": [
+      [
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        3,
+        1
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        1
+      ]
+    ],
+    "rows": [
+      {
+        "triple": [
+          2,
+          2,
+          0
+        ],
+        "name": "A_x16=2mm B_x26=2mm C_x21=0mm",
+        "compact": "(2,2,0)",
+        "survives": false,
+        "violations": [
+          {
+            "photo": "ORIG_R2",
+            "x": 22,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_R2",
+            "x": 23,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_L2",
+            "x": 19,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_L2",
+            "x": 20,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          }
+        ],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          2,
+          2,
+          1
+        ],
+        "name": "A_x16=2mm B_x26=2mm C_x21=1mm",
+        "compact": "(2,2,1)",
+        "survives": true,
+        "violations": [],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          2,
+          3,
+          0
+        ],
+        "name": "A_x16=2mm B_x26=3mm C_x21=0mm",
+        "compact": "(2,3,0)",
+        "survives": false,
+        "violations": [
+          {
+            "photo": "ORIG_R2",
+            "x": 22,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_R2",
+            "x": 23,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_L2",
+            "x": 19,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          }
+        ],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          2,
+          3,
+          1
+        ],
+        "name": "A_x16=2mm B_x26=3mm C_x21=1mm",
+        "compact": "(2,3,1)",
+        "survives": true,
+        "violations": [],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          3,
+          2,
+          0
+        ],
+        "name": "A_x16=3mm B_x26=2mm C_x21=0mm",
+        "compact": "(3,2,0)",
+        "survives": false,
+        "violations": [
+          {
+            "photo": "ORIG_R2",
+            "x": 23,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_L2",
+            "x": 19,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_L2",
+            "x": 20,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          }
+        ],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          3,
+          2,
+          1
+        ],
+        "name": "A_x16=3mm B_x26=2mm C_x21=1mm",
+        "compact": "(3,2,1)",
+        "survives": true,
+        "violations": [],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          3,
+          3,
+          0
+        ],
+        "name": "A_x16=3mm B_x26=3mm C_x21=0mm",
+        "compact": "(3,3,0)",
+        "survives": false,
+        "violations": [
+          {
+            "photo": "ORIG_R2",
+            "x": 23,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          },
+          {
+            "photo": "ORIG_L2",
+            "x": 19,
+            "observed": "D",
+            "predicted": "B",
+            "rule": "observed dark must be covered by a shadow"
+          }
+        ],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      },
+      {
+        "triple": [
+          3,
+          3,
+          1
+        ],
+        "name": "A_x16=3mm B_x26=3mm C_x21=1mm",
+        "compact": "(3,3,1)",
+        "survives": true,
+        "violations": [],
+        "signatures": {
+          "ORIG_R2": "BBBBMDDDDMDDBBMDDDD",
+          "ORIG_L2": "DDDDMBBDDMDDDDMBBBB"
+        }
+      }
+    ],
+    "survivor_names": [
+      "A_x16=2mm B_x26=2mm C_x21=1mm",
+      "A_x16=2mm B_x26=3mm C_x21=1mm",
+      "A_x16=3mm B_x26=2mm C_x21=1mm",
+      "A_x16=3mm B_x26=3mm C_x21=1mm"
+    ]
+  },
+  "survivors_triples": [
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      3,
+      1
+    ],
+    [
+      3,
+      2,
+      1
+    ],
+    [
+      3,
+      3,
+      1
+    ]
+  ],
+  "slot_resolution": {
+    "over_survivors": {
+      "R3": {
+        "direction": "right",
+        "sign": 1,
+        "rate": 3,
+        "label": "right-side 3-column lamp slot (lamp left, shadow toward +x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDBMDDDD",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDBMDDDD",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD"
+        },
+        "signature_classes": [
+          {
+            "signature": "BBBBMDDDDMDDDBMDDDD",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm"
+            ]
+          },
+          {
+            "signature": "BBBBMDDDDMDDDDMDDDD",
+            "triples": [
+              "A_x16=3mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": [
+              25
+            ]
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              25
+            ]
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": []
+          }
+        }
+      },
+      "R4": {
+        "direction": "right",
+        "sign": 1,
+        "rate": 4,
+        "label": "right-side 4-column lamp slot (lamp left, shadow toward +x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD"
+        },
+        "signature_classes": [
+          {
+            "signature": "BBBBMDDDDMDDDDMDDDD",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": []
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": []
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": []
+          }
+        }
+      },
+      "L3": {
+        "direction": "left",
+        "sign": -1,
+        "rate": 3,
+        "label": "left-side 3-column lamp slot (lamp right, shadow toward -x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "DDDDMBDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "DDDDMBDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB"
+        },
+        "signature_classes": [
+          {
+            "signature": "DDDDMBDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm"
+            ]
+          },
+          {
+            "signature": "DDDDMDDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=3mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              17
+            ]
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": [
+              17
+            ]
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": []
+          }
+        }
+      },
+      "L4": {
+        "direction": "left",
+        "sign": -1,
+        "rate": 4,
+        "label": "left-side 4-column lamp slot (lamp right, shadow toward -x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB"
+        },
+        "signature_classes": [
+          {
+            "signature": "DDDDMDDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": []
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": []
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": []
+          }
+        }
+      }
+    },
+    "over_all_eight": {
+      "R3": {
+        "direction": "right",
+        "sign": 1,
+        "rate": 3,
+        "label": "right-side 3-column lamp slot (lamp left, shadow toward +x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=0mm": "BBBBMDDDDMDBBBMDDDD",
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDBMDDDD",
+          "A_x16=2mm B_x26=3mm C_x21=0mm": "BBBBMDDDDMDBBBMDDDD",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDBMDDDD",
+          "A_x16=3mm B_x26=2mm C_x21=0mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=3mm C_x21=0mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD"
+        },
+        "signature_classes": [
+          {
+            "signature": "BBBBMDDDDMDBBBMDDDD",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=0mm",
+              "A_x16=2mm B_x26=3mm C_x21=0mm"
+            ]
+          },
+          {
+            "signature": "BBBBMDDDDMDDDBMDDDD",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm"
+            ]
+          },
+          {
+            "signature": "BBBBMDDDDMDDDDMDDDD",
+            "triples": [
+              "A_x16=3mm B_x26=2mm C_x21=0mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=0mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": [
+              23,
+              24,
+              25
+            ]
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              23,
+              24,
+              25
+            ]
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              23,
+              24,
+              25
+            ]
+          }
+        }
+      },
+      "R4": {
+        "direction": "right",
+        "sign": 1,
+        "rate": 4,
+        "label": "right-side 4-column lamp slot (lamp left, shadow toward +x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=0mm": "BBBBMDDDDMDDDBMDDDD",
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=2mm B_x26=3mm C_x21=0mm": "BBBBMDDDDMDDDBMDDDD",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=2mm C_x21=0mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=3mm C_x21=0mm": "BBBBMDDDDMDDDDMDDDD",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "BBBBMDDDDMDDDDMDDDD"
+        },
+        "signature_classes": [
+          {
+            "signature": "BBBBMDDDDMDDDBMDDDD",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=0mm",
+              "A_x16=2mm B_x26=3mm C_x21=0mm"
+            ]
+          },
+          {
+            "signature": "BBBBMDDDDMDDDDMDDDD",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm",
+              "A_x16=3mm B_x26=2mm C_x21=0mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=0mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              25
+            ]
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              25
+            ]
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              25
+            ]
+          }
+        }
+      },
+      "L3": {
+        "direction": "left",
+        "sign": -1,
+        "rate": 3,
+        "label": "left-side 3-column lamp slot (lamp right, shadow toward -x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=0mm": "DDDDMBBBDMDDDDMBBBB",
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "DDDDMBDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=3mm C_x21=0mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=2mm C_x21=0mm": "DDDDMBBBDMDDDDMBBBB",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "DDDDMBDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=3mm C_x21=0mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB"
+        },
+        "signature_classes": [
+          {
+            "signature": "DDDDMBBBDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=0mm",
+              "A_x16=3mm B_x26=2mm C_x21=0mm"
+            ]
+          },
+          {
+            "signature": "DDDDMBDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm"
+            ]
+          },
+          {
+            "signature": "DDDDMDDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=3mm C_x21=0mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=0mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              17,
+              18,
+              19
+            ]
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": true,
+            "ambiguous_pairs_sharing_signature": [],
+            "separating_columns": [
+              17,
+              18,
+              19
+            ]
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              17,
+              18,
+              19
+            ]
+          }
+        }
+      },
+      "L4": {
+        "direction": "left",
+        "sign": -1,
+        "rate": 4,
+        "label": "left-side 4-column lamp slot (lamp right, shadow toward -x)",
+        "signatures": {
+          "A_x16=2mm B_x26=2mm C_x21=0mm": "DDDDMBDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=2mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=3mm C_x21=0mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=2mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=2mm C_x21=0mm": "DDDDMBDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=2mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=3mm C_x21=0mm": "DDDDMDDDDMDDDDMBBBB",
+          "A_x16=3mm B_x26=3mm C_x21=1mm": "DDDDMDDDDMDDDDMBBBB"
+        },
+        "signature_classes": [
+          {
+            "signature": "DDDDMBDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=0mm",
+              "A_x16=3mm B_x26=2mm C_x21=0mm"
+            ]
+          },
+          {
+            "signature": "DDDDMDDDDMDDDDMBBBB",
+            "triples": [
+              "A_x16=2mm B_x26=2mm C_x21=1mm",
+              "A_x16=2mm B_x26=3mm C_x21=0mm",
+              "A_x16=2mm B_x26=3mm C_x21=1mm",
+              "A_x16=3mm B_x26=2mm C_x21=1mm",
+              "A_x16=3mm B_x26=3mm C_x21=0mm",
+              "A_x16=3mm B_x26=3mm C_x21=1mm"
+            ]
+          }
+        ],
+        "guarantees": {
+          "A_x16": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              17
+            ]
+          },
+          "B_x26": {
+            "height_domain": [
+              2,
+              3
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              17
+            ]
+          },
+          "C_x21": {
+            "height_domain": [
+              0,
+              1
+            ],
+            "guaranteed_unique": false,
+            "ambiguous_pairs_sharing_signature": [
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=2mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=2mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              },
+              {
+                "t1": "A_x16=2mm B_x26=3mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=2mm C_x21=1mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=0mm"
+              },
+              {
+                "t1": "A_x16=3mm B_x26=3mm C_x21=0mm",
+                "t2": "A_x16=3mm B_x26=3mm C_x21=1mm"
+              }
+            ],
+            "separating_columns": [
+              17
+            ]
+          }
+        }
+      }
+    }
+  },
+  "decision": {
+    "adopted_slot": "R3",
+    "adopted_slot_detail": {
+      "id": "R3",
+      "direction": "right",
+      "sign": 1,
+      "rate": 3,
+      "label": "right-side 3-column lamp slot (lamp left, shadow toward +x)"
+    },
+    "signable_scope": {
+      "committed": [
+        "A_x16"
+      ],
+      "pending": [
+        "B_x26"
+      ]
+    },
+    "tie_rule": "no single direction slot resolves both loaned embossings (their discriminating extensions point to opposite lamp sides); adopt the slot delivering the first work-card promised embossing",
+    "companion_slots_for_pending": {
+      "B_x26": "L3"
+    },
+    "candidate_evaluation": [
+      {
+        "slot": "R3",
+        "delivers_ambiguous": [
+          "A_x16"
+        ],
+        "already_fixed_by_originals": [],
+        "guarantees": {
+          "A_x16": true,
+          "B_x26": false
+        }
+      },
+      {
+        "slot": "R4",
+        "delivers_ambiguous": [],
+        "already_fixed_by_originals": [],
+        "guarantees": {
+          "A_x16": false,
+          "B_x26": false
+        }
+      },
+      {
+        "slot": "L3",
+        "delivers_ambiguous": [
+          "B_x26"
+        ],
+        "already_fixed_by_originals": [],
+        "guarantees": {
+          "A_x16": false,
+          "B_x26": true
+        }
+      },
+      {
+        "slot": "L4",
+        "delivers_ambiguous": [],
+        "already_fixed_by_originals": [],
+        "guarantees": {
+          "A_x16": false,
+          "B_x26": false
+        }
+      }
+    ],
+    "order_status": "ADOPTED_AWAITING_RETURN_PHOTO",
+    "verify_not_now": "No return photo yet; the order is saved but must not be Verify'd."
+  },
+  "return_photo_protocol": {
+    "tool_next": "MatFolio · Repeat examination · Paired image luminance (light-compare) selects this original order and the independent return capture; the band gate below is applied to the return's own D/B read.",
+    "steps": [
+      "Read the return band at the same x=12..30, y=22 with <=40 D / >=170 B / mask-supported middle U / unsupported ?; markers 16,21,26 stay M.",
+      "Filter the saved survivor triples group by group using the adopted slot's rate/direction union shadows; U/? columns impose no constraint.",
+      "Columns missing in the originals that are actually seen in the return may change the narrowing (new evidence).",
+      "If no surviving triple explains the whole observed code string -> reject the photo.",
+      "If compatible triples remain but a committed promised embossing is not unique -> keep PENDING and shoot the companion slot for the other side.",
+      "Only when every committed embossing has a unique height may the finding be Verify'd; the unmeasured loaned embossing stays unknown."
+    ],
+    "gate_function": "verify_return(order, return_code)"
+  },
+  "provenance_note": "The task container shipped only the MatFolio source repository and the brief; no source photo files were present. The two original plates were rendered deterministically from the work-card geometry in the brief and their band codes were read back from the PNG pixels with the stated thresholds; the decision is the robust geometry result and the engine recomputes if the real photos are dropped into gsb_199_19/photos/."
+}

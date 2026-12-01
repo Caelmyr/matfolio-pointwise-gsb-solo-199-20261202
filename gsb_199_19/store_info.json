@@ -1,0 +1,27 @@
+{
+  "data_root": "/workspace/data",
+  "workspace_id": "327e56fb18db43da9467331ca97e232c",
+  "captures": {
+    "ORIG_R2": "f5085526ea2f4feea71147b91a4d8884",
+    "ORIG_L2": "6e5b5d24e6174b1aa7fdd9975f505633"
+  },
+  "primary_finding_id": "86b02ea3912b4b25ad8f083dd58d33cc",
+  "secondary_finding_id": "985d5a8a67f14c9089189e24be8dcc8f",
+  "adopted_slot": "R3",
+  "signable_scope": {
+    "committed": [
+      "A_x16"
+    ],
+    "pending": [
+      "B_x26"
+    ]
+  },
+  "survivors": [
+    "A_x16=2mm B_x26=2mm C_x21=1mm",
+    "A_x16=2mm B_x26=3mm C_x21=1mm",
+    "A_x16=3mm B_x26=2mm C_x21=1mm",
+    "A_x16=3mm B_x26=3mm C_x21=1mm"
+  ],
+  "note": "IDs produced by persist_matfolio.py run 1; the trailing STORE_INFO write hit a KeyError after all DB writes completed, so this file records the printed IDs.",
+  "order_card_finding_id": "6f2c27587c21418eaae847406839ac4d"
+}
